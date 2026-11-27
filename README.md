@@ -75,10 +75,3 @@ Cada serviço é um _Web Service_ separado apontando para sua pasta (_Root Direc
   - opcional em todos: `TIMEOUT_INTEGRACAO=70` (permite esperar um serviço dormindo acordar)
 
 Antes da demonstração, chame `/api/health` de cada serviço para acordá-los.
-
-| Serviço | URL publicada |
-|---|---|
-| Tutores | _preencher_ |
-| Pets | _preencher_ |
-| Veterinários | _preencher_ |
-| Consultas | _preencher_ |
